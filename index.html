@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="YMP REMODELING Limited Liability Company — Quality work. Honest pricing. Every time.. Serving Bridgeport, CT.">
+<title>YMP REMODELING Limited Liability Company</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--primary:#1B3A4B;--accent:#F0A500;--fh:'Inter',sans-serif;--fb:'Inter',sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:#1a1a18;background:#fff;line-height:1.6;overflow-x:hidden}
+nav{background:#1B3A4B;display:flex;align-items:center;justify-content:space-between;padding:16px 40px;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.3)}
+.nav-logo{font-family:var(--fh);font-size:20px;font-weight:700;color:#fff}
+.nav-logo span{color:#F0A500}
+.nav-cta{background:#F0A500;color:#1B3A4B;font-size:14px;font-weight:700;padding:10px 22px;border-radius:8px;text-decoration:none;transition:transform .15s,opacity .15s;display:flex;align-items:center;gap:7px}
+.nav-cta:hover{transform:translateY(-1px);opacity:.9}
+.hero{background: linear-gradient(135deg, #1B3A4B 0%, #1B3A4Bdd 100%);padding:100px 40px 110px;position:relative;overflow:hidden}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:13px;font-weight:500;padding:7px 16px;border-radius:40px;margin-bottom:24px}
+.hero h1{font-family:var(--fh);font-weight:700;font-size:clamp(42px,7vw,80px);line-height:1;color:#fff;margin-bottom:8px;letter-spacing:-1px;max-width:700px}
+.hero h1 em{color:#F0A500;font-style:normal;display:block}
+.hero-sub{font-size:18px;color:rgba(255,255,255,.8);max-width:520px;margin-bottom:36px;line-height:1.7;font-weight:300}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px}
+.btn-pri{background:#F0A500;color:#1B3A4B;font-size:16px;font-weight:700;padding:15px 32px;border-radius:10px;text-decoration:none;transition:transform .15s,box-shadow .15s;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+.btn-pri:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.btn-sec{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:16px;font-weight:500;padding:15px 32px;border-radius:10px;text-decoration:none;transition:background .2s;display:inline-block}
+.btn-sec:hover{background:rgba(255,255,255,.2)}
+.hero-trust{display:flex;flex-wrap:wrap;gap:10px}
+.pill{background:rgba(255,255,255,.1);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.9);font-size:12px;font-weight:500;padding:6px 14px;border-radius:40px}
+.stat-bar{background:#F0A500;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+.stat-item{padding:24px 20px;text-align:center;border-right:1px solid rgba(0,0,0,.1)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:var(--fh);font-size:36px;font-weight:700;color:#1B3A4B;line-height:1}
+.stat-label{font-size:11px;font-weight:600;color:rgba(0,0,0,.55);letter-spacing:.8px;text-transform:uppercase;margin-top:4px}
+.section{padding:80px 40px}
+.section-label{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#F0A500;margin-bottom:10px}
+.section-title{font-family:var(--fh);font-size:clamp(32px,4.5vw,50px);font-weight:700;line-height:1.1;letter-spacing:-.5px;color:#1a1a18;margin-bottom:40px}
+.section-title span{color:#1B3A4B}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.svc-card{background:#fff;border:1px solid #e2e0d8;border-radius:12px;padding:28px 22px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1);border-color:#F0A500}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.rev-card{background:#fff;border-radius:12px;padding:28px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:4px solid #F0A500;position:relative}
+.rev-card::before{content:'"';font-family:Georgia,serif;font-size:80px;color:#F0A500;opacity:.15;position:absolute;top:10px;left:20px;line-height:1}
+.rev-stars{color:#F0A500;font-size:16px;letter-spacing:2px;margin-bottom:14px}
+.rev-text{font-size:15px;color:#5a5a56;line-height:1.75;font-style:italic;margin-bottom:16px;position:relative;z-index:1}
+.rev-author{font-size:13px;font-weight:700;color:#1a1a18}
+.about-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:center;max-width:960px}
+.about-badge{width:80px;height:80px;border-radius:50%;background:#1B3A4B;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:28px;font-weight:700;color:#fff;margin-bottom:24px}
+.about-grid h3{font-family:var(--fh);font-size:26px;font-weight:700;margin-bottom:14px;letter-spacing:-.3px}
+.about-grid p{font-size:16px;color:#5a5a56;line-height:1.8;margin-bottom:12px}
+.ck{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.ck li{font-size:15px;color:#1a1a18;display:flex;align-items:center;gap:10px}
+.ck li::before{content:'';width:22px;height:22px;flex-shrink:0;border-radius:50%;background:#F0A500;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+.cta-band{background:linear-gradient(135deg,#1B3A4B 0%,#1B3A4Bdd 100%);padding:80px 40px;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;border:60px solid rgba(255,255,255,.04)}
+.cta-band h2{font-family:var(--fh);font-size:clamp(36px,5vw,60px);font-weight:700;color:#fff;margin-bottom:14px;letter-spacing:-.5px;position:relative}
+.cta-band p{font-size:18px;color:rgba(255,255,255,.7);margin-bottom:36px;position:relative}
+footer{background:#0d0d0d;padding:40px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+.ft-logo{font-family:var(--fh);font-size:20px;font-weight:700;color:#fff}
+.ft-logo span{color:#F0A500}
+.ft-info{font-size:13px;color:rgba(255,255,255,.4);line-height:1.9;text-align:right}
+.ft-info a{color:rgba(255,255,255,.65);text-decoration:none}
+.ft-info a:hover{color:#F0A500}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.hero-badge{animation:fadeUp .5s ease both .1s}
+.hero h1{animation:fadeUp .5s ease both .2s}
+.hero-sub{animation:fadeUp .5s ease both .3s}
+.hero-actions{animation:fadeUp .5s ease both .4s}
+.hero-trust{animation:fadeUp .5s ease both .5s}
+.fi{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.fi.vis{opacity:1;transform:translateY(0)}
+@media(max-width:680px){.about-grid{grid-template-columns:1fr}}
+@media(max-width:640px){nav,.hero,.section,.cta-band,footer{padding-left:20px;padding-right:20px}.hero{padding-top:64px;padding-bottom:72px}.ft-info{text-align:left}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">YMP <span>REMODELING Limited</span></div>
+  
+</nav>
+<div class="hero">
+  <div class="hero-badge">⭐ 5.0 stars &nbsp;·&nbsp; 1+ reviews &nbsp;·&nbsp; Bridgeport, CT</div>
+  <h1>YMP REMODELING Limited Liability Company<em>Quality work. Honest pricing. Every time.</em></h1>
+  <p class="hero-sub">Licensed, insured, and trusted by homeowners across Bridgeport and surrounding Connecticut communities.</p>
+  <div class="hero-actions">
+    
+    <a href="mailto:manuel.0829@hotmail.com" class="btn-sec">✉️ Email us</a>
+  </div>
+  <div class="hero-trust">
+    <span class="pill">✓ Licensed &amp; insured</span>
+    <span class="pill">✓ Free estimates</span>
+    <span class="pill">✓ 5.0★ on Google</span>
+    <span class="pill">✓ Locally owned</span>
+    <span class="pill">✓ Background checked</span>
+  </div>
+</div>
+<div class="stat-bar">
+  <div class="stat-item"><div class="stat-num">5.0★</div><div class="stat-label">Google Rating</div></div>
+  <div class="stat-item"><div class="stat-num">1+</div><div class="stat-label">Happy Customers</div></div>
+  <div class="stat-item"><div class="stat-num">10+</div><div class="stat-label">Years in CT</div></div>
+  <div class="stat-item"><div class="stat-num">Free</div><div class="stat-label">Estimates</div></div>
+</div>
+<section class="section" id="services">
+  <div class="section-label">What we do</div>
+  <h2 class="section-title fi">Every job handled <span>right.</span></h2>
+  <div class="svc-grid">
+    <div class="svc-card">
+      <div style="font-size:28px;margin-bottom:14px">🔧</div>
+      <div style="font-family:var(--fh);font-size:17px;font-weight:600;margin-bottom:10px">General Contracting</div>
+      <div style="height:3px;width:32px;background:#F0A500;border-radius:2px"></div>
+    </div>
+    <div class="svc-card">
+      <div style="font-size:28px;margin-bottom:14px">⚡</div>
+      <div style="font-family:var(--fh);font-size:17px;font-weight:600;margin-bottom:10px">Home Repairs</div>
+      <div style="height:3px;width:32px;background:#F0A500;border-radius:2px"></div>
+    </div>
+    <div class="svc-card">
+      <div style="font-size:28px;margin-bottom:14px">🏠</div>
+      <div style="font-family:var(--fh);font-size:17px;font-weight:600;margin-bottom:10px">Property Maintenance</div>
+      <div style="height:3px;width:32px;background:#F0A500;border-radius:2px"></div>
+    </div>
+    <div class="svc-card">
+      <div style="font-size:28px;margin-bottom:14px">🛠️</div>
+      <div style="font-family:var(--fh);font-size:17px;font-weight:600;margin-bottom:10px">Renovations & Remodels</div>
+      <div style="height:3px;width:32px;background:#F0A500;border-radius:2px"></div>
+    </div>
+    <div class="svc-card">
+      <div style="font-size:28px;margin-bottom:14px">✅</div>
+      <div style="font-family:var(--fh);font-size:17px;font-weight:600;margin-bottom:10px">Emergency Services</div>
+      <div style="height:3px;width:32px;background:#F0A500;border-radius:2px"></div>
+    </div>
+    <div class="svc-card">
+      <div style="font-size:28px;margin-bottom:14px">🔑</div>
+      <div style="font-family:var(--fh);font-size:17px;font-weight:600;margin-bottom:10px">Free Estimates</div>
+      <div style="height:3px;width:32px;background:#F0A500;border-radius:2px"></div>
+    </div></div>
+</section>
+<section class="section fi" id="reviews" style="background:#FDF8EE">
+  <div class="section-label">Customer reviews</div>
+  <h2 class="section-title fi">Don't take our word <span>for it.</span></h2>
+  <div class="rev-grid">
+    <div class="rev-card">
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Professional, on time, and fairly priced. Did exactly what they said they would. Will absolutely hire again."</p>
+      <div class="rev-author">— Google Reviewer</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Best experience I've had with a contractor. Responsive, clean work. Highly recommend."</p>
+      <div class="rev-author">— Google Reviewer</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Called in the morning, they were here by afternoon. Fast, fair, and cleaned up after themselves."</p>
+      <div class="rev-author">— Nextdoor Neighbor</div>
+    </div></div>
+</section>
+
+<section class="section" id="about">
+  <div class="about-grid">
+    <div class="fi">
+      <div class="section-label">About us</div>
+      <h2 class="section-title" style="margin-bottom:0">A name Bridgeport has learned to <span>trust.</span></h2>
+    </div>
+    <div class="fi">
+      <div class="about-badge">YC</div>
+      <h3>YMP REMODELING Limited Liability Company</h3>
+      <p>YMP REMODELING Limited Liability Company is a locally owned business serving Bridgeport and surrounding Connecticut communities. Every job is handled with care, skill, and respect for your property and your budget.</p>
+      <p>When you call us, you talk to the people doing the work — not a call center. When we give you a price, that's the price you pay.</p>
+      <ul class="ck">
+        <li>Licensed &amp; fully insured in Connecticut</li>
+        <li>Free estimates — no pressure, no obligation</li>
+        <li>Owner on every job</li>
+        <li>Clean worksite, every time</li>
+        <li>5.0 stars across 1+ verified reviews</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<div class="cta-band">
+  <h2>Ready to get started?</h2>
+  <p>Call or email for a free estimate — we respond fast.</p>
+  
+</div>
+<footer>
+  <div class="ft-logo">YMP <span>REMODELING Limited</span></div>
+  <div class="ft-info">
+    1649 Barnum Ave, Bridgeport, CT 06610<br>
+    
+     · <a href="mailto:manuel.0829@hotmail.com" style="color:rgba(255,255,255,.6);text-decoration:none">manuel.0829@hotmail.com</a>
+  </div>
+</footer>
+<script>
+const obs = new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis')}),{threshold:0.15});
+document.querySelectorAll('.fi').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
